@@ -134,3 +134,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+# Revision: Brent cycle detection keeps it fast.
